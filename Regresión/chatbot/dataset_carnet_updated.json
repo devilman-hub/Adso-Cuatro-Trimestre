@@ -1,0 +1,617 @@
+{
+  "intents": [
+    {
+      "tag": "descarga_carnet",
+      "patterns": [
+        "¿dónde consigo mi carnet?",
+        "¿Cómo obtener mi carnet?",
+        "¿Dónde puedo descargar mi carnet?",
+        "¿Cómo puedo descargar el carnet?",
+        "¿Dónde puedo obtener mi carnet?",
+        "¿Cómo consigo mi carnet?",
+        "¿Dónde encuentro mi carnet?",
+        "¿Cómo obtengo mi carnet?",
+        "¿Dónde puedo acceder a mi carnet?",
+        "¿Cómo puedo descargar mi carnet?",
+        "¿Dónde puedo bajar mi carnet?",
+        "¿Cómo descargo mi carnet?",
+        "¿Dónde se puede obtener el carnet?",
+        "¿Qué pasos sigo para descargar mi carnet?",
+        "¿En donde descargo mi carnet?",
+        "¿Se puede descargar en la playstore?",
+        "¿Se puede descargar en la appstore?",
+        "No tengo carnet",
+        "¿Como puedo acceder al carnet?",
+        "quiero decargar el carnet",
+        "perdi mi carnet",
+        "Como puedo descargar el carnet",
+        "Como descargo la aplicación del carnet"
+      ],
+      "required_matches": {
+        "primary": ["descargar", "obtener", "conseguir"],
+        "secondary": ["carnet", "digital", "aplicación"]
+      },
+      "responses": [
+        "¿Quieres descargar tu carnet digital? Si usas Android, descárgalo desde la Play Store aquí: https://play.google.com/store/apps/details?id=com.unidaddesarrollo.carneulagrancolombia&pcampaignid=web_share Si tienes un iPhone, encuéntralo en la App Store: https://apps.apple.com/co/app/carnet-u-la-gran-colombia/id6476014674.",
+        "Tu carnet digital está disponible en Android e iPhone. Si usas Android, descárgalo aquí: https://play.google.com/store/apps/details?id=com.unidaddesarrollo.carneulagrancolombia&pcampaignid=web_share. Si tienes un iPhone, consíguelo aquí: https://apps.apple.com/co/app/carnet-u-la-gran-colombia/id6476014674",
+        "Descarga tu carnet digital en segundos. Android: https://play.google.com/store/apps/details?id=com.unidaddesarrollo.carneulagrancolombia&pcampaignid=web_share. iPhone: https://apps.apple.com/co/app/carnet-u-la-gran-colombia/id6476014674.",
+        "Puedes obtener el carnet digital en Android descargándolo desde la Play Store: https://play.google.com/store/apps/details?id=com.unidaddesarrollo.carneulagrancolombia&pcampaignid=web_share o en iPhone desde la App Store: https://apps.apple.com/co/app/carnet-u-la-gran-colombia/id6476014674",
+        "Para descargar el carnet usa la Play Store en Android: https://play.google.com/store/apps/details?id=com.unidaddesarrollo.carneulagrancolombia&pcampaignid=web_share O la App Store en iPhone: https://apps.apple.com/co/app/carnet-u-la-gran-colombia/id6476014674"
+      ]
+    },
+    {
+      "tag": "credenciales_invalidas",
+      "patterns": [
+        "Estoy ingresando la misma clave del sistema académico, pero me dice que es incorrecta.",
+        "Uso la contraseña del sistema académico, pero no me deja entrar.",
+        "¿Por qué me dice que la clave es incorrecta si es la misma del sistema académico?",
+        "Pongo la misma contraseña del sistema académico, pero no funciona.",
+        "Uso la misma clave del correo y del sistema, pero dice que es incorrecta.",
+        "Me dice que mi contraseña es incorrecta, aunque uso la del sistema académico."
+      ],
+      "required_matches": {
+        "primary": ["credenciales", "contraseña", "clave"],
+        "secondary": ["incorrecta", "error", "problema"]
+      },
+      "responses": [
+        "Si sus credenciales no funcionan: 1. Verifique formato: Sin mayúsculas, espacios o caracteres especiales. 2. Restablezca aquí su contraseña: https://wwwp.ugc.edu.co/sede/bogota/pages/restablecer/acceso/accesoPreguntas.php Nota: Este cambio afectará todas las plataformas vinculadas (Correo, Sistema académico, Campus virtual).",
+        "Solución paso a paso: Paso 1: Asegúrese de escribir su contraseña exactamente como la registró (ej: sin tildes). Paso 2: Si persiste el error, use este enlace para restablecer su contraseña: https://wwwp.ugc.edu.co/sede/bogota/pages/restablecer/acceso/accesoPreguntas.php Importante: La nueva contraseña se sincronizará en el sistema académico, correo institucional y campus virtual.",
+        "Si no puedes iniciar sesión, revisa que la contraseña esté bien escrita, sin errores como espacios extra o caracteres especiales. Si el problema persiste, puedes cambiar tu contraseña desde este enlace: https://wwwp.ugc.edu.co/sede/bogota/pages/restablecer/acceso/accesoPreguntas.php. Este cambio se reflejará en el correo, sistema académico y campus virtual."
+      ]
+    },
+    {
+      "tag": "carnet_credenciales",
+      "patterns": [
+        "No recuerdo el usuario ni contraseña de mi carnet",
+        "Cual es mi usuario",
+        "¡cuales son mis credenciales?",
+        "No recuerdo mi credencial",
+        "No recuerdo mis usuarios",
+        "No sé mis credenciales para entrar al carnet.",
+        "No sé cuál es mi credencial",
+        "No recuerdo mis credencial"
+      ],
+      "required_matches": {
+        "primary": ["credenciales", "usuario", "contraseña"],
+        "secondary": ["recordar", "olvidé", "no recuerdo"]
+      },
+      "responses": [
+        "¡Recuerda!: Las credenciales del carnet son las mismas que usas en el sistema de gestión académico y el campus virtual (número de identificación y contraseña).",
+        "Importante: Las credenciales del carnet son iguales a las que usas en el sistema académico y el campus virtual. Verifica que ingresaste correctamente tu número de identificación y contraseña.",
+        "¿Tienes problemas de acceso? Asegúrate de que las credenciales que usas para el carnet sean las mismas del sistema de gestión académico y el campus virtual (número de documento y contraseña)."
+      ]
+    },
+    {
+      "tag": "contraseña_carnet",
+      "patterns": [
+        "No conozco la contraseña para mi carnet",
+        "Olvidé la contraseña del carnet",
+        "No recuerdo la contraseña de mi carnet.",
+        "He olvidado la contraseña para acceder a mi carnet.",
+        "No tengo la clave para mi carnet",
+        "No tengo presente la contraseña de mi carnet.",
+        "No sé cuál es la contraseña para mi carnet.",
+        "Olvidé la clave de acceso a mi carnet.",
+        "No sé la clave para mi carnet.",
+        "No tengo la contraseña que necesito para mi carnet.",
+        "No puedo recordar la contraseña de mi carnet.",
+        "No puedo entrar sin mi contraseña",
+        "Olvidé mi clave de acceso al carnet"
+      ],
+      "required_matches": {
+        "primary": ["contraseña", "clave", "acceso"],
+        "secondary": ["olvidé", "no recuerdo", "problema"]
+      },
+      "responses": [
+        "¿Olvidaste la contraseña de tu carnet? No te preocupes, puedes restablecerla fácilmente: Abre la aplicación del carnet y selecciona la opción '¿Olvidaste la contraseña?' O accede directamente aquí: https://wwwp.ugc.edu.co/sede/bogota/pages/restablecer/acceso/accesoPreguntas.php. Importante: Este cambio también afectará otras plataformas como el sistema académico y el campus virtual.",
+        "¿No recuerdas tu contraseña? ¡No hay problema! Puedes recuperarla siguiendo estos pasos: Ingresa a la aplicación del carnet y haz clic en '¿Olvidaste la contraseña?' También puedes hacerlo directamente desde aquí: https://wwwp.ugc.edu.co/sede/bogota/pages/restablecer/acceso/accesoPreguntas.php. Nota: Al cambiar tu contraseña aquí, también se actualizará en otras herramientas académicas."
+      ]
+    },
+    {
+      "tag": "soporte_asesor",
+      "patterns": [
+        "Como puedo comunicarme con soporte tecnico",
+        "Puedo comunicarme con un asesor",
+        "Cómo puedo contactar a un asesor técnico",
+        "A quién puedo acudir para soporte técnico",
+        "Hay algún correo para comunicarme con soporte técnico",
+        "Cómo puedo obtener ayuda técnica",
+        "Con quién puedo hablar sobre problemas técnicos",
+        "Dónde puedo escribir para obtener soporte",
+        "Hay algún contacto disponible para soporte técnico",
+        "Cómo puedo resolver dudas técnicas",
+        "Me pueden dar un correo para comunicarme con soporte",
+        "Cuál es el correo de soporte técnico",
+        "Cómo puedo solicitar ayuda de un asesor",
+        "Donde queda sistemas de la información"
+      ],
+      "required_matches": {
+        "primary": ["soporte", "asesor", "ayuda"],
+        "secondary": ["técnico", "problema", "contacto"]
+      },
+      "responses": [
+        "¿Necesitas ayuda con soporte técnico? ¡Estamos aquí para asistirte! Puedes comunicarte con un asesor escribiéndonos a: soporte.tecnologia@ugc.edu.co. Estaremos atentos para ayudarte con cualquier duda o solicitud.",
+        "¿Tienes dudas o problemas técnicos? No te preocupes, nuestro equipo de soporte está listo para ayudarte. Contáctanos a través de: soporte.tecnologia@ugc.edu.co. Te brindaremos asistencia rápida y efectiva.",
+        "Soporte Técnico a tu disposición. Si necesitas ayuda con algún problema, no dudes en escribirnos a: soporte.tecnologia@ugc.edu.co. Nuestro equipo estará encantado de asistirte."
+      ]
+    },
+    {
+      "tag": "enlaces_invalidos",
+      "patterns": [
+        "Los enlaces no funcionan",
+        "No me envia a ningun lugar",
+        "Me aparece error pagina no encontrada",
+        "No abre el enlace",
+        "Intento entrar pero no puedo",
+        "Aparece error 404 NOT FOUND",
+        "No funciona los enlaces",
+        "El enlace se encuentra inhabilitado",
+        "Se encuentran inhabilitados los enlaces"
+      ],
+      "required_matches": {
+        "primary": ["enlace", "link", "url"],
+        "secondary": ["error", "no funciona", "problema"]
+      },
+      "responses": [
+        "Si tienes problemas con los enlaces: Intenta borrar la caché de tu navegador, recarga la página y realiza nuevamente el proceso.",
+        "Alternativa: Si los enlaces no funcionan correctamente, prueba usar un navegador web diferente y repite el proceso para verificar si el problema persiste.",
+        "Conexión a Internet: Asegúrate de que tu conexión a Internet sea estable y vuelve a intentar el procedimiento si los enlaces no están funcionando.",
+        "Reporta el problema: Si el problema persiste después de intentar las soluciones, comunícate con nosotros al correo electrónico: soporte.tecnologia@ugc.edu.co para reportar el fallo."
+      ]
+    },
+    {
+      "tag": "parece_que_algo_no_esta_bien_carnet",
+      "patterns": [
+        "¡Uy! Parece que algo no está bien.",
+        "Ingreso las credenciales del carnet correctamente y aparece un error.",
+        "He ingresado las credenciales del carnet de forma correcta, pero muestra un error.",
+        "Introduzco las credenciales del carnet adecuadamente y se genera un error.",
+        "Escribí las credenciales del carnet correctamente y aún así aparece un error.",
+        "Coloco las credenciales del carnet bien, pero me aparece un mensaje de error.",
+        "Ingreso mis credenciales del carnet correctamente y surge un error.",
+        "Cuando ingreso el usuario y contraseña me muestra un error sobre la matricula",
+        "Trato de acceder pero aparece un error con la matrícula",
+        "No puedo ingresar a mi carnet",
+        "Me sale un error al intentar acceder",
+        "He introducido las credenciales del carnet sin errores, pero aún así muestra un fallo.",
+        "Las credenciales del carnet están correctas, pero se produce un error al intentar acceder.",
+        "Escribí correctamente las credenciales del carnet y aún así aparece un error.",
+        "Ya entre a la aplicacion pero no puedo entrar",
+        "me aparece un error y no me deja ingresar al carnet",
+        "Me aparece error al momento de ingresar a la aplicación"
+      ],
+      "required_matches": {
+        "primary": ["error", "problema", "fallo"],
+        "secondary": ["carnet", "credenciales", "acceso"]
+      },
+      "responses": [
+        "¿No puedes acceder al carnet? No te preocupes, sigue estos pasos: Verifica que tengas una carga académica activa. Si no la tienes, acércate a tu facultad. Asegúrate de que tu matrícula financiera esté cerrada en Cartera. Recuerda que pueden pasar aproximadamente 5 días después del pago para que tengas acceso al carnet. Si el problema continúa, acércate a Sistemas de Información.",
+        "¿Tienes problema con el acceso al carnet? Si al ingresar te aparece un error, revisa lo siguiente: Asegúrate de tener una carga académica activa este semestre. Verifica en Cartera que tu matrícula financiera esté cerrada correctamente. Recuerda que el acceso puede tardar hasta 5 días después del pago. Si después de esto el problema persiste, acércate a Sistemas de Información."
+      ]
+    },
+    {
+      "tag": "carnet_fisico",
+      "patterns": [
+        "¿Dónde puedo solicitar mi carnet en físico?",
+        "¿Cómo hago para obtener mi carné estudiantil en físico?",
+        "¿Cuál es el proceso para tramitar mi carné físico?",
+        "¿Dónde se puede recoger el carné en físico?",
+        "¿Qué pasos debo seguir para obtener mi carné en físico?",
+        "¿Cómo solicito la impresión de mi carné universitario?",
+        "¿En qué oficina puedo gestionar mi carné en físico?",
+        "¿Cuánto tiempo tarda la entrega del carné en físico?",
+        "¿Es obligatorio tener el carné en físico? ¿Cómo lo consigo?",
+        "No tengo carnet",
+        "Perdí mi carnet",
+        "Me falta el carnet",
+        "No cuento con carnet"
+      ],
+      "required_matches": {
+        "primary": ["carnet", "físico", "impresión"],
+        "secondary": ["solicitar", "obtener", "tramitar"]
+      },
+      "responses": [
+        "Recuerda que el carnet es solo digital. Descárgalo en tu celular: Si usas Android, descárgalo desde la Play Store aquí: https://play.google.com/store/apps/details?id=com.unidaddesarrollo.carneulagrancolombia&pcampaignid=web_share Si tienes un iPhone, encuéntralo en la App Store: https://apps.apple.com/co/app/carnet-u-la-gran-colombia/id6476014674",
+        "El carnet es 100% digital. Si tienes un dispositivo Android, descárgalo en la Play Store: https://play.google.com/store/apps/details?id=com.unidaddesarrollo.carneulagrancolombia&pcampaignid=web_share. Si usas iPhone, descárgalo en la App Store: https://apps.apple.com/co/app/carnet-u-la-gran-colombia/id6476014674."
+      ]
+    },
+    {
+      "tag": "vinculacion_cambio_contraseña",
+      "patterns": [
+        "¿Qué sistemas están vinculados a la contraseña del carné?",
+        "¿Tendré problemas con otros accesos si modifico la clave del carné?",
+        "¿El cambio de clave del carnet afecta mi acceso a otros servicios?",
+        "si cambio la contraseña, cuales son las plataformas plataformas vinculadas",
+        "¿Mi cuenta del carnet está vinculada a otros servicios digitales?"
+      ],
+      "required_matches": {
+        "primary": ["contraseña", "clave", "cambio"],
+        "secondary": ["vinculado", "afecta", "servicios"]
+      },
+      "responses": [
+        "Recuerda que la contraseña del carnet está vinculada con tu correo institucional, campus, sistema académico y otras herramientas académicas, al momento en que cambias la contraseña del carné se cambiarán automáticamente.",
+        "Si actualizas tu contraseña del carnet, esta se refleja en el correo institucional, el campus virtual y demás servicios académicos asociados.",
+        "Si decides cambiar la contraseña del carnet, automáticamente se modificará en todas las plataformas académicas vinculadas."
+      ]
+    },
+    {
+      "tag": "matricula_financiera",
+      "patterns": [
+        "¿Dónde puedo verificar el estado de mi matrícula financiera?",
+        "¿Cómo puedo verificar el estado de mi pago de matrícula?",
+        "¿Dónde reviso si mi pago de matrícula ha sido procesado?",
+        "¿Cómo puedo saber si mi matrícula financiera ya está activa?",
+        "¿Con quien puedo validar el estado de mi matrícula financiera?",
+        "¿Qué debo hacer si mi matrícula financiera no está activa y no puedo acceder al carnet?",
+        "¿Cómo puedo activar mi matrícula financiera si no tengo acceso?",
+        "¿Dónde verifico si mi matrícula financiera está activa?",
+        "¿Qué opciones tengo si mi matrícula no está activa?",
+        "Como puedo ver el estado de mi matricula financiera?"
+      ],
+      "required_matches": {
+        "primary": ["matrícula", "financiera", "pago"],
+        "secondary": ["verificar", "estado", "activa"]
+      },
+      "responses": [
+        "¿Cómo verificar el estado de tu matrícula financiera? Si ya realizaste el pago, dirígete a la oficina de Cartera para validar tu matrícula. Si aún no has pagado, puedes hacerlo a través de la plataforma de la UGC: https://serviciosit.ugc.edu.co/sede/bogota/invoice/facturugc.php. Importante: Mientras tanto, puedes ingresar presentando tu correo institucional o tu horario de clases. Recuerda que el carné estará disponible aproximadamente 5 días después del pago.",
+        "Verificación de matrícula financiera: 1. Si ya realizaste el pago, revisa su confirmación en la oficina de Cartera. 2. Si aún no lo has hecho, puedes efectuarlo en línea en: https://serviciosit.ugc.edu.co/sede/bogota/invoice/facturugc.php. Recuerda: Mientras se procesa, puedes ingresar con tu correo institucional o mostrando tu horario de clases. El carné estará disponible aproximadamente 5 días después del pago."
+      ]
+    },
+    {
+      "tag": "matricula_academica",
+      "patterns": [
+        "¿Cómo puedo activar mi matrícula académica si no tengo acceso ?",
+        "¿A dónde debo acudir si mi matrícula academica no está activa y no puedo acceder a los servicios universitarios?",
+        "¿Qué pasos debo seguir si mi matrícula academica o está pendiente y no puedo acceder al carnet?",
+        "Donde puedoe verificar mi matricula academica",
+        "Como puedo saber el estado de mi matricula academica"
+      ],
+      "required_matches": {
+        "primary": ["matrícula", "académica", "activa"],
+        "secondary": ["verificar", "estado", "acceso"]
+      },
+      "responses": [
+        "¿Cómo saber si tu matrícula académica está activa? Para verificar el estado de tu matrícula académica, comunícate con tu facultad.",
+        "Verificación de matrícula académica. Si tienes dudas sobre el estado de tu matrícula académica, puedes consultarlo visitando la oficina de tu facultad.",
+        "¿Tu matrícula académica está activa? Para confirmarlo, revisa con tu facultad."
+      ]
+    },
+    {
+      "tag": "mensaje_LDAP",
+      "patterns": [
+        "Cuando cambio mi contraseña me dice parece que el usuario no está registrado en LDAP",
+        "Me aparece un error de usuario no registrado en LDAP",
+        "Intento cambiar mi contraseña y dice que no estoy en LDAP",
+        "No puedo cambiar mi contraseña porque dice que no estoy en LDAP",
+        "El sistema dice que mi usuario no está registrado en LDAP"
+      ],
+      "required_matches": {
+        "primary": ["LDAP", "usuario", "registrado"],
+        "secondary": ["error", "problema", "contraseña"]
+      },
+      "responses": [
+        "Si ves el mensaje 'usuario no registrado en LDAP', comunicate con sistemas de la información.",
+        "Si al cambiar tu contraseña aparece 'usuario no registrado en LDAP', contacta a sistemas de la información.",
+        "Este error puede significar que tu usuario no está sincronizado con el sistema. ¡No te preocupes! comunicate con sistemas de la información y lo solucionaremos por ti."
+      ]
+    },
+    {
+      "tag": "out_of_scope",
+      "patterns": [
+        "¿Qué día es hoy?",
+        "¿Cómo amaneciste?",
+        "¿Cuánto cuesta la matrícula?",
+        "¿Dónde están los baños?",
+        "¿Cuándo son las vacaciones?",
+        "¿Cómo me inscribo a materias?",
+        "¿Quién es el rector?",
+        "¿Dónde queda la biblioteca?",
+        "¿Cuándo salen las notas?",
+        "¿Hay parqueadero?",
+        "¿Cómo cancelar materias?",
+        "¿Qué documentos necesito para grado?",
+        "¿Cuál es el horario de la cafetería?",
+        "¿Dónde puedo estudiar?",
+        "¿Cómo está el clima?",
+        "¿Qué tal tu día?",
+        "Hola",
+        "Buenos días",
+        "¿Cómo estás?",
+        "¿Qué haces?",
+        "¿Cuántos años tienes?",
+        "¿De dónde eres?",
+        "¿Cuál es tu nombre?",
+        "¿Qué opinas de política?",
+        "¿Te gusta el fútbol?",
+        "¿Qué música escuchas?",
+        "¿Tienes novia?",
+        "¿Cuál es tu comida favorita?",
+        "¿Dónde vives?",
+        "¿Qué programas de TV ves?",
+        "¿Cuándo es el próximo feriado?",
+        "¿Cómo llegar a la universidad?",
+        "¿Dónde pago la mensualidad?",
+        "¿Hay descuentos estudiantiles?",
+        "¿Cómo funciona la beca?",
+        "¿Dónde imprimo documentos?",
+        "¿Cuál es el código de vestimenta?",
+        "¿Hay gimnasio en la universidad?",
+        "¿Cómo me uno a un grupo estudiantil?",
+        "¿Dónde están las aulas?",
+        "¿Qué carreras hay?",
+        "¿Cómo cambio de carrera?",
+        "¿Cuándo empiezan las clases?",
+        "¿Hay clases virtuales?",
+        "¿Cómo contacto a un profesor?",
+        "¿Dónde está la enfermería?",
+        "¿Hay servicio médico?",
+        "¿Cómo reporto una emergencia?",
+        "¿Dónde compro libros?",
+        "¿Hay laboratorios disponibles?",
+        "¿Cómo reservo un salón?",
+        "¿Qué eventos hay esta semana?",
+        "¿Hay intercambios estudiantiles?",
+        "¿Cómo obtengo mi diploma?",
+        "¿Dónde valido mi título?",
+        "¿Hay oportunidades de empleo?",
+        "¿Cómo accedo a prácticas profesionales?",
+        "¿Qué tal el tiempo?",
+        "¿Conoces algún chiste?",
+        "¿Qué piensas sobre la vida?",
+        "¿Cuál es el sentido de la vida?",
+        "¿Crees en Dios?",
+        "¿Qué opinas de los extraterrestres?",
+        "¿Te gusta bailar?",
+        "¿Sabes cocinar?",
+        "¿Qué planes tienes para el fin de semana?",
+        "¿Has viajado mucho?",
+        "¿Cuál es tu película favorita?",
+        "¿Lees libros?",
+        "¿Practicas algún deporte?",
+        "¿Tienes mascotas?",
+        "¿Cuál es tu color favorito?",
+        "¿Te gusta la pizza?",
+        "¿Prefieres el café o el té?",
+        "¿Sabes algún idioma?",
+        "¿Qué harías con un millón de dólares?",
+        "¿Tienes miedo a algo?",
+        "¿Cuál es tu sueño?",
+        "¿Qué consejo me darías?",
+        "¿Cómo fue tu infancia?",
+        "¿Tienes hermanos?",
+        "¿Cuál es tu estación favorita?",
+        "¿Te gusta la playa o la montaña?",
+        "¿Qué superhéroe serías?",
+        "¿Prefieres dulce o salado?",
+        "¿Eres optimista o pesimista?",
+        "¿Qué te molesta más?",
+        "¿Qué te hace feliz?",
+        "¿Cuál fue tu mejor día?",
+        "¿Qué cambiarías del mundo?",
+        "¿Crees en los fantasmas?",
+        "¿Tienes algún talento oculto?",
+        "¿Cuál es tu mayor logro?",
+        "¿Qué te da más miedo?",
+        "¿Prefieres la ciudad o el campo?",
+        "¿Te gusta madrugar?",
+        "¿Eres una persona nocturna?",
+        "¿Qué hiciste ayer?",
+        "¿Tienes planes para mañana?",
+        "¿Cuál es tu recuerdo más bonito?",
+        "¿Qué te inspira?",
+        "¿Cómo te relajas?",
+        "¿Qué te estresa más?",
+        "¿Tienes algún hobby?",
+        "¿Coleccionas algo?",
+        "¿Te gusta cocinar?",
+        "¿Prefieres hablar o escuchar?",
+        "¿Eres introvertido o extrovertido?",
+        "¿Qué opinas del amor?",
+        "¿Crees en el amor a primera vista?",
+        "¿Cuál es tu tipo de música favorita?",
+        "¿Tocas algún instrumento?",
+        "¿Te gusta cantar?",
+        "¿Vas al cine seguido?",
+        "¿Prefieres series o películas?",
+        "¿Juegas videojuegos?",
+        "¿Te gusta la tecnología?",
+        "¿Usas mucho las redes sociales?",
+        "¿Qué aplicación usas más?",
+        "¿Te gusta hacer ejercicio?",
+        "¿Practicas yoga?",
+        "¿Te gusta meditar?",
+        "¿Crees en la suerte?",
+        "¿Qué opinas del destino?",
+        "¿Te consideras una persona afortunada?",
+        "¿Cuál es tu número favorito?",
+        "¿Tienes alguna superstición?",
+        "¿Qué opinas de la astrología?",
+        "¿En qué signo del zodiaco naciste?",
+        "¿Crees en los horóscopos?",
+        "¿Qué día de la semana prefieres?",
+        "¿Te gusta la lluvia?",
+        "¿Prefieres el calor o el frío?",
+        "¿Cuál es tu estilo de ropa favorito?",
+        "¿Te gusta ir de compras?",
+        "¿Prefieres ahorrar o gastar?",
+        "¿Qué harías en un día libre?",
+        "¿Te gusta viajar?",
+        "¿Cuál ha sido tu mejor viaje?",
+        "¿A dónde te gustaría viajar?",
+        "¿Prefieres viajar solo o acompañado?",
+        "¿Te gusta la aventura?",
+        "¿Eres una persona arriesgada?",
+        "¿Qué opinas de los retos?",
+        "¿Te gusta competir?",
+        "¿Eres bueno perdiendo?",
+        "¿Qué opinas de ganar?",
+        "¿Te consideras ambicioso?",
+        "¿Cuáles son tus metas?",
+        "¿Tienes sueños por cumplir?",
+        "¿Qué te motiva cada día?",
+        "¿Cómo defines el éxito?",
+        "¿Qué es lo más importante en la vida?",
+        "¿Te arrepientes de algo?",
+        "¿Qué cambiarías de tu pasado?",
+        "¿Cómo te ves en 10 años?",
+        "¿Qué consejo le darías a tu yo del pasado?",
+        "¿Cuál es tu filosofía de vida?",
+        "¿Te consideras una buena persona?",
+        "¿Qué es lo que más valoras en las personas?",
+        "¿Qué te molesta de la gente?",
+        "¿Confías fácilmente en las personas?",
+        "¿Eres una persona celosa?",
+        "¿Te consideras romántico?",
+        "¿Crees en las relaciones a distancia?",
+        "¿Prefieres estar solo o acompañado?",
+        "¿Qué opinas de la soledad?",
+        "¿Te gusta conocer gente nueva?",
+        "¿Eres tímido o sociable?",
+        "¿Te gusta hablar en público?",
+        "¿Te pones nervioso fácilmente?",
+        "¿Cómo manejas el estrés?",
+        "¿Qué haces cuando estás triste?",
+        "¿Lloras seguido?",
+        "¿Te enojas fácilmente?",
+        "¿Cómo controlas la ira?",
+        "¿Eres rencoroso?",
+        "¿Perdonas fácilmente?",
+        "¿Qué opinas de la venganza?",
+        "¿Te consideras justo?",
+        "¿Qué opinas de las mentiras?",
+        "¿Has mentido alguna vez?",
+        "¿Te han roto el corazón?",
+        "¿Has roto algún corazón?",
+        "¿Qué opinas del matrimonio?",
+        "¿Quieres tener hijos?",
+        "¿Te gustan los niños?",
+        "¿Cómo fue tu relación con tus padres?",
+        "¿Qué opinas de la familia?",
+        "¿Mantienes contacto con tu familia?",
+        "¿Tienes muchos amigos?",
+        "¿Qué valoras más en la amistad?",
+        "¿Has perdido amigos importantes?",
+        "¿Te cuesta hacer amigos nuevos?",
+        "¿Prefieres tener pocos amigos o muchos conocidos?",
+        "¿Qué haces en tu tiempo libre?",
+        "¿Te aburres seguido?",
+        "¿Cómo combates el aburrimiento?",
+        "¿Te gusta la rutina?",
+        "¿Prefieres la estabilidad o el cambio?",
+        "¿Te adaptas fácilmente?",
+        "¿Eres una persona flexible?",
+        "¿Te consideras testarudo?",
+        "¿Cambias de opinión seguido?",
+        "¿Eres indeciso?",
+        "¿Te gusta tomar decisiones?",
+        "¿Planificas mucho o eres espontáneo?",
+        "¿Te gusta improvisar?",
+        "¿Eres puntual?",
+        "¿Te molesta que lleguen tarde?",
+        "¿Eres organizado?",
+        "¿Te gusta el orden?",
+        "¿Eres perfeccionista?",
+        "¿Te frustras cuando algo sale mal?",
+        "¿Cómo manejas el fracaso?",
+        "¿Aprendes de tus errores?",
+        "¿Te consideras inteligente?",
+        "¿Qué tipo de inteligencia crees que tienes?",
+        "¿Te gusta aprender cosas nuevas?",
+        "¿Lees por placer?",
+        "¿Prefieres ficción o no ficción?",
+        "¿Cuál fue el último libro que leíste?",
+        "¿Te gusta escribir?",
+        "¿Llevas un diario?",
+        "¿Te gusta la poesía?",
+        "¿Escribes poemas?",
+        "¿Te consideras creativo?",
+        "¿Te gusta el arte?",
+        "¿Sabes dibujar?",
+        "¿Te gusta pintar?",
+        "¿Has ido a museos?",
+        "¿Qué tipo de arte prefieres?",
+        "¿Te gusta la música clásica?",
+        "¿Prefieres rock o pop?",
+        "¿Te gusta el reggaeton?",
+        "¿Escuchas música en otros idiomas?",
+        "¿Cantas bajo la ducha?",
+        "¿Bailas cuando estás solo?",
+        "¿Te da pena bailar en público?",
+        "¿Te gusta ir a conciertos?",
+        "¿Has estado en algún festival?"
+      ],
+      "required_matches": {
+        "primary": [],
+        "secondary": []
+      },
+      "responses": [
+        "Lo siento, no puedo ayudarte con esa consulta. Para preguntas sobre temas generales, te recomiendo contactar directamente a la oficina de atención al estudiante o visitar el portal web de la universidad.",
+        "Esa información está fuera de mi alcance. Te sugiero comunicarte con soporte técnico al correo soporte.tecnologia@ugc.edu.co para mayor orientación sobre temas relacionados con el carnet digital.",
+        "No tengo información sobre ese tema específico. Para consultas generales de la universidad, puedes dirigirte a la oficina de atención al estudiante o revisar la página web oficial.",
+        "Mi función específica es ayudarte con consultas sobre el carnet digital universitario. Para otras preguntas, te recomiendo contactar las áreas correspondientes de la universidad.",
+        "No puedo asistirte con esa consulta particular. Si necesitas ayuda con el carnet digital, estaré encantado de ayudarte. Para otros temas, contacta a soporte técnico: soporte.tecnologia@ugc.edu.co"
+      ],
+      "synonyms": {
+        "fuera_de_alcance": ["no relacionado", "tema externo", "consulta general", "pregunta ajena", "fuera del scope", "no específico", "información externa", "consulta no relacionada", "tema diferente", "pregunta general"]
+      },
+      "error_codes": {
+        "400": "Consulta fuera del scope del sistema. Este chatbot está especializado en consultas sobre el carnet digital.",
+        "404": "Información no disponible. El sistema está diseñado específicamente para consultas sobre el carnet universitario digital."
+      }
+    }
+  ],
+  "global_synonyms": {
+    "universidad": ["institución educativa", "centro educativo", "alma mater", "academia", "campus", "escuela superior", "centro de estudios", "institución académica", "centro universitario", "claustro"],
+    "estudiante": ["alumno", "aprendiz", "educando", "discípulo", "escolar", "pupilo", "colegial", "académico", "universitario", "cursante"],
+    "problema": ["inconveniente", "dificultad", "contratiempo", "obstáculo", "complicación", "impedimento", "traba", "percance", "aprieto", "adversidad"],
+    "ayuda": ["asistencia", "apoyo", "soporte", "auxilio", "colaboración", "respaldo", "cooperación", "contribución", "refuerzo", "sostén"],
+    "aplicación": ["app", "programa", "software", "herramienta", "utilidad", "recurso", "sistema", "plataforma", "servicio", "interfaz"]
+  },
+  "error_handling": {
+    "rate_limiting": {
+      "max_attempts": 3,
+      "timeframe": 60,
+      "cooldown": 300
+    },
+    "typo_tolerance": {
+      "levenshtein_distance": 2,
+      "phonetic_matching": true,
+      "common_typos": {
+        "carnet": ["carné", "carnét", "carne", "carned"],
+        "universidad": ["univercidad", "unibersidad", "uninversidad"],
+        "contraseña": ["contrasena", "contraseña", "contraceña", "contrasenia"],
+        "académico": ["academico", "acaddemico", "academiko"],
+        "matrícula": ["matricula", "matrricula", "matrícula"],
+        "ugc": ["ugk", "ucg", "ulgc"],
+        "correo": ["coreo", "correo", "correro"],
+        "institucional": ["intitucional", "institusional", "intucional"],
+        "sistema": ["cistema", "systema", "cictema"],
+        "aplicación": ["aplicasion", "applicacion", "app"]
+      }
+    },
+    "feedback_loop": {
+      "collect_unknown_queries": true,
+      "log_failed_matches": true,
+      "suggest_improvements": true
+    }
+  },
+  "session_management": {
+    "timeout": 1800,
+    "context_retention": 3,
+    "max_turns": 10,
+    "authentication_required": ["personal_data", "status_check"]
+  },
+  "analytics": {
+    "track_queries": true,
+    "success_rate": true,
+    "common_issues": true,
+    "user_satisfaction": true,
+    "response_time": true
+  },
+  "maintenance": {
+    "update_frequency": "weekly",
+    "backup_dataset": true,
+    "version_control": true,
+    "performance_monitoring": true
+  }
+}

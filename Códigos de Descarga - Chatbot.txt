@@ -1,0 +1,7 @@
+
+
+Fine Tunning.
+
+1. pip install transformers dataset torch accelerate
+
+2. pip install datasets

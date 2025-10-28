@@ -1,0 +1,22 @@
+{
+  "vocab_size": 1000,
+  "max_length": 20,
+  "num_classes": 13,
+  "train_accuracy": 0.9762712121009827,
+  "val_accuracy ": 1.0,
+  "classes": [
+    "carnet_credenciales",
+    "carnet_fisico",
+    "contrase\u00f1a_carnet",
+    "credenciales_invalidas",
+    "descarga_carnet",
+    "enlaces_invalidos",
+    "matricula_academica",
+    "matricula_financiera",
+    "mensaje_LDAP",
+    "out_of_scope",
+    "parece_que_algo_no_esta_bien_carnet",
+    "soporte_asesor",
+    "vinculacion_cambio_contrase\u00f1a"
+  ]
+}

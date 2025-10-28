@@ -1,0 +1,43 @@
+{
+    "intents": [
+
+        {
+
+            "tag": "planeta",
+            "patters": [
+                "¿Qué nombre le pondrías a un planeta nuevo?",
+                "¿Cómo le asignarías si existiera un planeta nuevo?",
+                "¿Qué nombre le pondrías a un planeta nuevo?",
+                "¿Cuál nombre le colocarías a un planeta nuevo?",
+                "¿Cómo llamarías a un nuevo planeta?",
+                "¿Qué nombre le denominarías si existiera un planeta nuevo?",
+                "¿Qué nombre designarías a un planeta nuevo?",
+                "¿Qué nombre le nominarías a un planeta nuevo?",
+                "¿Qué nombre le proclamarías a un planeta nuevo?",
+                "¿Qué nombre le pondrías a un nuevo planeta?"
+            ],
+            "required_matches": {
+                "primary": ["poner", "asignar", "colocar", "llamar", "denominar", "designar", "proclamar", "nombre"],
+                "secondary": ["planeta", "nuevo", "existir"]
+            },
+            "responses": [
+                "¡Que emocionante pregunta! Si descubriera un planeta nuevo, lle pondría 'Astro Nova', porque significa 'Estrella Nueva' en latín.",
+                "El nombre 'Terronova' es la combinación de 'Tierra' y 'Nueva', por lo tanto me parece un nombre un poco común para un planeta nuevo.",
+                "Imagínate el nombre 'Terra Luminis', que es la unión entre 'Tierra' y 'Luz', siendo un planeta lleno de vida y brillo.",
+                "Si yo pudiera asignarle un nombre, lo llamaría 'Oortis', inspirado en la nube de Oort; la región de nuestro sistema solar llena de misterios.",
+                "Un nombre que me gustaría para un planeta nuevo podría ser 'Zenthos', evocando la idea de paz y armonía en un lugar lejano.",
+                "Para un planeta nuevo, elegiría 'Lumière', porque evoca tanto la luz absoluta como en un mundo lleno de vida y color.",
+                "Mi propuesta sería 'Elyon', que suena como un lugar celestias, lleno de maravillas y secretos aún por descubrir.",
+                "Mi idea de ponerle un nombre a un planeta nuevo suena interesante, por lo tanto le colocaría 'Cosmopolyta', que mezcla el Universo y secretos asombrosos.",
+                "Me parece que 'Natuzane' es un nombre bonito para un planeta nuevo, que estaría lleno de Naturaleza y animales increíbles por doquier.",
+                "'Ulterlux' suena como a 'La Luz del más allá', lo que me parece un nombre fantástico para un planeta nuevo."
+
+            ]
+
+
+        }
+
+    ]
+
+    
+}

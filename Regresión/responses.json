@@ -1,0 +1,68 @@
+{
+  "descarga_carnet": [
+    "¿Quieres descargar tu carnet digital? Si usas Android, descárgalo desde la Play Store aquí: https://play.google.com/store/apps/details?id=com.unidaddesarrollo.carneulagrancolombia&pcampaignid=web_share Si tienes un iPhone, encuéntralo en la App Store: https://apps.apple.com/co/app/carnet-u-la-gran-colombia/id6476014674.",
+    "Tu carnet digital está disponible en Android e iPhone. Si usas Android, descárgalo aquí: https://play.google.com/store/apps/details?id=com.unidaddesarrollo.carneulagrancolombia&pcampaignid=web_share. Si tienes un iPhone, consíguelo aquí: https://apps.apple.com/co/app/carnet-u-la-gran-colombia/id6476014674",
+    "Descarga tu carnet digital en segundos. Android: https://play.google.com/store/apps/details?id=com.unidaddesarrollo.carneulagrancolombia&pcampaignid=web_share. iPhone: https://apps.apple.com/co/app/carnet-u-la-gran-colombia/id6476014674.",
+    "Puedes obtener el carnet digital en Android descargándolo desde la Play Store: https://play.google.com/store/apps/details?id=com.unidaddesarrollo.carneulagrancolombia&pcampaignid=web_share o en iPhone desde la App Store: https://apps.apple.com/co/app/carnet-u-la-gran-colombia/id6476014674",
+    "Para descargar el carnet usa la Play Store en Android: https://play.google.com/store/apps/details?id=com.unidaddesarrollo.carneulagrancolombia&pcampaignid=web_share O la App Store en iPhone: https://apps.apple.com/co/app/carnet-u-la-gran-colombia/id6476014674"
+  ],
+  "credenciales_invalidas": [
+    "Si sus credenciales no funcionan: 1. Verifique formato: Sin mayúsculas, espacios o caracteres especiales. 2. Restablezca aquí su contraseña: https://wwwp.ugc.edu.co/sede/bogota/pages/restablecer/acceso/accesoPreguntas.php Nota: Este cambio afectará todas las plataformas vinculadas (Correo, Sistema académico, Campus virtual).",
+    "Solución paso a paso: Paso 1: Asegúrese de escribir su contraseña exactamente como la registró (ej: sin tildes). Paso 2: Si persiste el error, use este enlace para restablecer su contraseña: https://wwwp.ugc.edu.co/sede/bogota/pages/restablecer/acceso/accesoPreguntas.php Importante: La nueva contraseña se sincronizará en el sistema académico, correo institucional y campus virtual.",
+    "Si no puedes iniciar sesión, revisa que la contraseña esté bien escrita, sin errores como espacios extra o caracteres especiales. Si el problema persiste, puedes cambiar tu contraseña desde este enlace: https://wwwp.ugc.edu.co/sede/bogota/pages/restablecer/acceso/accesoPreguntas.php. Este cambio se reflejará en el correo, sistema académico y campus virtual."
+  ],
+  "carnet_credenciales": [
+    "¡Recuerda!: Las credenciales del carnet son las mismas que usas en el sistema de gestión académico y el campus virtual (número de identificación y contraseña).",
+    "Importante: Las credenciales del carnet son iguales a las que usas en el sistema académico y el campus virtual. Verifica que ingresaste correctamente tu número de identificación y contraseña.",
+    "¿Tienes problemas de acceso? Asegúrate de que las credenciales que usas para el carnet sean las mismas del sistema de gestión académico y el campus virtual (número de documento y contraseña)."
+  ],
+  "contraseña_carnet": [
+    "¿Olvidaste la contraseña de tu carnet? No te preocupes, puedes restablecerla fácilmente: Abre la aplicación del carnet y selecciona la opción '¿Olvidaste la contraseña?' O accede directamente aquí: https://wwwp.ugc.edu.co/sede/bogota/pages/restablecer/acceso/accesoPreguntas.php. Importante: Este cambio también afectará otras plataformas como el sistema académico y el campus virtual.",
+    "¿No recuerdas tu contraseña? ¡No hay problema! Puedes recuperarla siguiendo estos pasos: Ingresa a la aplicación del carnet y haz clic en '¿Olvidaste la contraseña?' También puedes hacerlo directamente desde aquí: https://wwwp.ugc.edu.co/sede/bogota/pages/restablecer/acceso/accesoPreguntas.php. Nota: Al cambiar tu contraseña aquí, también se actualizará en otras herramientas académicas."
+  ],
+  "soporte_asesor": [
+    "¿Necesitas ayuda con soporte técnico? ¡Estamos aquí para asistirte! Puedes comunicarte con un asesor escribiéndonos a: soporte.tecnologia@ugc.edu.co. Estaremos atentos para ayudarte con cualquier duda o solicitud.",
+    "¿Tienes dudas o problemas técnicos? No te preocupes, nuestro equipo de soporte está listo para ayudarte. Contáctanos a través de: soporte.tecnologia@ugc.edu.co. Te brindaremos asistencia rápida y efectiva.",
+    "Soporte Técnico a tu disposición. Si necesitas ayuda con algún problema, no dudes en escribirnos a: soporte.tecnologia@ugc.edu.co. Nuestro equipo estará encantado de asistirte."
+  ],
+  "enlaces_invalidos": [
+    "Si tienes problemas con los enlaces: Intenta borrar la caché de tu navegador, recarga la página y realiza nuevamente el proceso.",
+    "Alternativa: Si los enlaces no funcionan correctamente, prueba usar un navegador web diferente y repite el proceso para verificar si el problema persiste.",
+    "Conexión a Internet: Asegúrate de que tu conexión a Internet sea estable y vuelve a intentar el procedimiento si los enlaces no están funcionando.",
+    "Reporta el problema: Si el problema persiste después de intentar las soluciones, comunícate con nosotros al correo electrónico: soporte.tecnologia@ugc.edu.co para reportar el fallo."
+  ],
+  "parece_que_algo_no_esta_bien_carnet": [
+    "¿No puedes acceder al carnet? No te preocupes, sigue estos pasos: Verifica que tengas una carga académica activa. Si no la tienes, acércate a tu facultad. Asegúrate de que tu matrícula financiera esté cerrada en Cartera. Recuerda que pueden pasar aproximadamente 5 días después del pago para que tengas acceso al carnet. Si el problema continúa, acércate a Sistemas de Información.",
+    "¿Tienes problema con el acceso al carnet? Si al ingresar te aparece un error, revisa lo siguiente: Asegúrate de tener una carga académica activa este semestre. Verifica en Cartera que tu matrícula financiera esté cerrada correctamente. Recuerda que el acceso puede tardar hasta 5 días después del pago. Si después de esto el problema persiste, acércate a Sistemas de Información."
+  ],
+  "carnet_fisico": [
+    "Recuerda que el carnet es solo digital. Descárgalo en tu celular: Si usas Android, descárgalo desde la Play Store aquí: https://play.google.com/store/apps/details?id=com.unidaddesarrollo.carneulagrancolombia&pcampaignid=web_share Si tienes un iPhone, encuéntralo en la App Store: https://apps.apple.com/co/app/carnet-u-la-gran-colombia/id6476014674",
+    "El carnet es 100% digital. Si tienes un dispositivo Android, descárgalo en la Play Store: https://play.google.com/store/apps/details?id=com.unidaddesarrollo.carneulagrancolombia&pcampaignid=web_share. Si usas iPhone, descárgalo en la App Store: https://apps.apple.com/co/app/carnet-u-la-gran-colombia/id6476014674."
+  ],
+  "vinculacion_cambio_contraseña": [
+    "Recuerda que la contraseña del carnet está vinculada con tu correo institucional, campus, sistema académico y otras herramientas académicas, al momento en que cambias la contraseña del carné se cambiarán automáticamente.",
+    "Si actualizas tu contraseña del carnet, esta se refleja en el correo institucional, el campus virtual y demás servicios académicos asociados.",
+    "Si decides cambiar la contraseña del carnet, automáticamente se modificará en todas las plataformas académicas vinculadas."
+  ],
+  "matricula_financiera": [
+    "¿Cómo verificar el estado de tu matrícula financiera? Si ya realizaste el pago, dirígete a la oficina de Cartera para validar tu matrícula. Si aún no has pagado, puedes hacerlo a través de la plataforma de la UGC: https://serviciosit.ugc.edu.co/sede/bogota/invoice/facturugc.php. Importante: Mientras tanto, puedes ingresar presentando tu correo institucional o tu horario de clases. Recuerda que el carné estará disponible aproximadamente 5 días después del pago.",
+    "Verificación de matrícula financiera: 1. Si ya realizaste el pago, revisa su confirmación en la oficina de Cartera. 2. Si aún no lo has hecho, puedes efectuarlo en línea en: https://serviciosit.ugc.edu.co/sede/bogota/invoice/facturugc.php. Recuerda: Mientras se procesa, puedes ingresar con tu correo institucional o mostrando tu horario de clases. El carné estará disponible aproximadamente 5 días después del pago."
+  ],
+  "matricula_academica": [
+    "¿Cómo saber si tu matrícula académica está activa? Para verificar el estado de tu matrícula académica, comunícate con tu facultad.",
+    "Verificación de matrícula académica. Si tienes dudas sobre el estado de tu matrícula académica, puedes consultarlo visitando la oficina de tu facultad.",
+    "¿Tu matrícula académica está activa? Para confirmarlo, revisa con tu facultad."
+  ],
+  "mensaje_LDAP": [
+    "Si ves el mensaje 'usuario no registrado en LDAP', comunicate con sistemas de la información.",
+    "Si al cambiar tu contraseña aparece 'usuario no registrado en LDAP', contacta a sistemas de la información.",
+    "Este error puede significar que tu usuario no está sincronizado con el sistema. ¡No te preocupes! comunicate con sistemas de la información y lo solucionaremos por ti."
+  ],
+  "out_of_scope": [
+    "Lo siento, no puedo ayudarte con esa consulta. Para preguntas sobre temas generales, te recomiendo contactar directamente a la oficina de atención al estudiante o visitar el portal web de la universidad.",
+    "Esa información está fuera de mi alcance. Te sugiero comunicarte con soporte técnico al correo soporte.tecnologia@ugc.edu.co para mayor orientación sobre temas relacionados con el carnet digital.",
+    "No tengo información sobre ese tema específico. Para consultas generales de la universidad, puedes dirigirte a la oficina de atención al estudiante o revisar la página web oficial.",
+    "Mi función específica es ayudarte con consultas sobre el carnet digital universitario. Para otras preguntas, te recomiendo contactar las áreas correspondientes de la universidad.",
+    "No puedo asistirte con esa consulta particular. Si necesitas ayuda con el carnet digital, estaré encantado de ayudarte. Para otros temas, contacta a soporte técnico: soporte.tecnologia@ugc.edu.co"
+  ]
+}
